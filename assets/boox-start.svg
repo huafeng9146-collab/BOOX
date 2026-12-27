@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="156" viewBox="0 0 1000 156" role="img" aria-labelledby="ttl ds">
+  <title id="ttl">BOOX　剪映本地 MCP　下载源码 ZIP</title>
+  <desc id="ds">点击下载适用于 Windows x64 的 BOOX 源码压缩包</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#07111d"/><stop offset="1" stop-color="#11253b"/></linearGradient>
+    <linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="454" y1="78" x2="700" y2="78"><stop stop-color="#65f2c6"/><stop offset=".5" stop-color="#83dfff"/><stop offset="1" stop-color="#9c90ff"/></linearGradient>
+  </defs>
+  <rect width="1000" height="156" fill="url(#bg)" rx="18"/>
+  <g transform="translate(37 52) skewX(-12)">
+    <rect x="6" width="57" height="12" rx="6" fill="#6cf5ca"/>
+    <rect x="25" y="19" width="38" height="12" rx="6" fill="#7edffe"/>
+    <rect x="6" y="38" width="49" height="12" rx="6" fill="#949dff"/>
+  </g>
+  <g fill="#f6fbff" font-family="Arial,Helvetica,sans-serif" font-weight="900">
+    <text x="123" y="85" font-size="63" letter-spacing="-3">BOO<tspan fill="#6cf5ca">X</tspan></text>
+    <text x="316" y="62" font-size="15" fill="#99b2cc" font-family="Consolas,monospace" letter-spacing="1.5">WIN x64</text>
+  </g>
+  <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">
+    <text x="127" y="118" font-size="21" font-weight="500" fill="#d0deed" letter-spacing="2">剪映本地 MCP</text>
+    <g fill="url(#wave)"><rect x="454" y="75.5" width="2.5" height="5" rx="1.2"/><rect x="458" y="71.5" width="2.5" height="13" rx="1.2"/><rect x="462" y="67.5" width="2.5" height="21" rx="1.2"/><rect x="466" y="65" width="2.5" height="26" rx="1.2"/><rect x="470" y="64.5" width="2.5" height="27" rx="1.2"/><rect x="474" y="64" width="2.5" height="28" rx="1.2"/><rect x="478" y="59" width="2.5" height="38" rx="1.2"/><rect x="482" y="56" width="2.5" height="44" rx="1.2"/><rect x="486" y="56.5" width="2.5" height="43" rx="1.2"/><rect x="490" y="60" width="2.5" height="36" rx="1.2"/><rect x="494" y="59" width="2.5" height="38" rx="1.2"/><rect x="498" y="55" width="2.5" height="46" rx="1.2"/><rect x="502" y="55" width="2.5" height="46" rx="1.2"/><rect x="506" y="59" width="2.5" height="38" rx="1.2"/><rect x="510" y="66" width="2.5" height="24" rx="1.2"/><rect x="514" y="62" width="2.5" height="32" rx="1.2"/><rect x="518" y="59" width="2.5" height="38" rx="1.2"/><rect x="522" y="60.5" width="2.5" height="35" rx="1.2"/><rect x="526" y="76" width="2.5" height="4" rx="1.2"/><rect x="530" y="76" width="2.5" height="4" rx="1.2"/><rect x="534" y="76" width="2.5" height="4" rx="1.2"/><rect x="538" y="76" width="2.5" height="4" rx="1.2"/><rect x="542" y="76" width="2.5" height="4" rx="1.2"/><rect x="546" y="65" width="2.5" height="26" rx="1.2"/><rect x="550" y="62.5" width="2.5" height="31" rx="1.2"/><rect x="554" y="53.5" width="2.5" height="49" rx="1.2"/><rect x="558" y="49.5" width="2.5" height="57" rx="1.2"/><rect x="562" y="51" width="2.5" height="54" rx="1.2"/><rect x="566" y="56" width="2.5" height="44" rx="1.2"/><rect x="570" y="48" width="2.5" height="60" rx="1.2"/><rect x="574" y="40.5" width="2.5" height="75" rx="1.2"/><rect x="578" y="39" width="2.5" height="78" rx="1.2"/><rect x="582" y="43.5" width="2.5" height="69" rx="1.2"/><rect x="586" y="48" width="2.5" height="60" rx="1.2"/><rect x="590" y="40.5" width="2.5" height="75" rx="1.2"/><rect x="594" y="38" width="2.5" height="80" rx="1.2"/><rect x="598" y="41" width="2.5" height="74" rx="1.2"/><rect x="602" y="49" width="2.5" height="58" rx="1.2"/><rect x="606" y="51.5" width="2.5" height="53" rx="1.2"/><rect x="610" y="47.5" width="2.5" height="61" rx="1.2"/><rect x="614" y="48.5" width="2.5" height="59" rx="1.2"/><rect x="618" y="54.5" width="2.5" height="47" rx="1.2"/><rect x="622" y="64" width="2.5" height="28" rx="1.2"/><rect x="626" y="76" width="2.5" height="4" rx="1.2"/><rect x="630" y="76" width="2.5" height="4" rx="1.2"/><rect x="634" y="76" width="2.5" height="4" rx="1.2"/><rect x="638" y="76" width="2.5" height="4" rx="1.2"/><rect x="642" y="76" width="2.5" height="4" rx="1.2"/><rect x="646" y="66" width="2.5" height="24" rx="1.2"/><rect x="650" y="63.5" width="2.5" height="29" rx="1.2"/><rect x="654" y="64" width="2.5" height="28" rx="1.2"/><rect x="658" y="68" width="2.5" height="20" rx="1.2"/><rect x="662" y="68" width="2.5" height="20" rx="1.2"/><rect x="666" y="63.5" width="2.5" height="29" rx="1.2"/><rect x="670" y="62" width="2.5" height="32" rx="1.2"/><rect x="674" y="63.5" width="2.5" height="29" rx="1.2"/><rect x="678" y="67" width="2.5" height="22" rx="1.2"/><rect x="682" y="66" width="2.5" height="24" rx="1.2"/><rect x="686" y="65" width="2.5" height="26" rx="1.2"/><rect x="690" y="67" width="2.5" height="22" rx="1.2"/><rect x="694" y="70.5" width="2.5" height="15" rx="1.2"/><rect x="698" y="75.5" width="2.5" height="5" rx="1.2"/></g>
+    <path d="M602 32v95" stroke="#d1e2ef" stroke-width="2"/>
+    <path d="M595 29h14v7l-7 7-7-7z" fill="#d1e2ef"/>
+    <rect x="743" y="44" width="218" height="68" rx="14" fill="#68f1c9"/>
+    <path d="M780 65v19m-8-8 8 8 8-8m-21 9v6h26v-6" stroke="#09151f" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none"/>
+    <text x="812" y="87" font-size="24" font-weight="700" fill="#09151f">下载源码 ZIP</text>
+  </g>
+</svg>
