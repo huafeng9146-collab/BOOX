@@ -1,14 +1,14 @@
 # BOOX 使用手册
 
-[返回项目首页](README.md)
+[返回项目首页](README.md)　·　[视频说明书](VIDEO.md)　·　[下载源码 ZIP](https://github.com/huafeng9146-collab/BOOX/archive/refs/heads/main.zip)
 
 BOOX 1.0.0 ｜ Windows x64 ｜ Python 3.13 ｜ stdio
 
-用 Codex 编排视频、声音和文字，生成剪映可编辑草稿和本地 MP4。BOOX 不调用剪映官方 Agent，不上传素材，也不需要填写模型 API Key。Codex 本身和你在剪映中另行使用的会员资源或 AI 服务仍适用各自的计费规则。
+用 Codex 编排视频、声音和文字，生成剪映可编辑草稿和本地 MP4。BOOX 在本地读写素材，无需提供模型 API Key 即可使用本地工具。它不调用剪映 AI Agent。Codex 本身和你在剪映中另行使用的会员资源或 AI 服务仍适用各自的计费规则。
 
 ## 开始使用
 
-完成[安装与注册](README.md#安装)后，新开一次 Codex 会话即可调用 **BOOX**。也可通过本目录的命令行直接执行。项目目录移动后需重新配置绝对路径。
+完成[安装与注册](README.md#安装)后，新开一次 Codex 会话即可调用 **BOOX**。也可通过本目录的命令行直接执行。如果你曾经安装过 BOOX，先运行 `codex mcp get BOOX` 核对启动路径。同名注册会被保留，移动项目后需要更新路径。
 
 可以尝试以下指令。
 
@@ -22,9 +22,26 @@ BOOX 1.0.0 ｜ Windows x64 ｜ Python 3.13 ｜ stdio
 
 ## 样片与验收
 
-运行 `demo.py` 会用原创几何动画和短促噪声生成一份新示例。它创建两个视频片段、两段可编辑中文字幕、一个音频片段和缩放关键帧。示例不调用 AI，不会自动写入剪映根目录。文件位置见命令输出中的 `report.json`。
+[30 秒视频说明书](VIDEO.md)展示功能。下面的 8 秒样片则用来验证安装，不需要自己准备素材。
 
-在 Windows x64 的剪映专业版 12.1.0.15067 中，已验证一份 8 秒、1280×720、30 fps 工程。检查了两个镜头、文字轨、音频轨和缩放关键帧，关闭后重新打开成功。MP4 由 BOOX 的本地渲染器生成。该测试不代表所有效果或其他剪映版本都支持。
+![八秒示例。蓝绿色环形线条切换为橙色波形。](assets/boox.gif)
+
+在项目根目录运行下列命令。
+
+```powershell
+.\.venv\Scripts\python.exe demo.py
+```
+
+脚本用原创几何动画和短促噪声生成一份新示例。它创建两个视频片段、两段可编辑中文字幕、一个音频片段和缩放关键帧。示例不调用 AI，不会自动写入剪映根目录。打开命令输出中的 `report.json`，使用下表查找结果。
+
+| 想做什么 | 查看哪个字段 |
+| --- | --- |
+| 播放样片 | `preview.path` 指向本地 MP4 |
+| 逐帧检查 | `preview.review` 指向 HTML，请和 MP4 放在一起 |
+| 在剪映继续编辑 | 把 `project.project_id` 交给 BOOX 的 `install_draft`，回到剪映首页打开新草稿 |
+| 携带素材迁移 | `package.path` 指向 OTIOZ 交换包 |
+
+在 Windows x64 的剪映专业版 12.1.0.15067 中，已验证一份 8 秒、1280×720、30 fps 工程。检查了两个镜头、文字轨、音频轨和缩放关键帧，关闭后重新打开成功。MP4 由 BOOX 的本地渲染器生成。其他剪映版本和专属效果需要分别验证。
 
 ## 工具速查
 
@@ -103,10 +120,12 @@ $python = ".\.venv\Scripts\python.exe"
 .\setup.ps1 -Test -Register
 ```
 
-只运行 `setup.ps1` 不会注册 MCP。已存在的 BOOX 注册会保留。用 `codex mcp get BOOX` 检查实际命令。也可在其他 stdio 客户端中直接指定本目录下 `.venv\Scripts\python.exe`，参数为 `-B` 和 `run.py` 的绝对路径，环境变量 `PYTHONUTF8=1`。长片渲染建议将宿主调用超时设为 1800 秒。
+只运行 `setup.ps1` 会准备本地环境，只有加上 `-Register` 才会尝试在 Codex 中注册。也可在其他 stdio 客户端中直接指定本目录下 `.venv\Scripts\python.exe`，参数为 `-B` 和 `run.py` 的绝对路径，环境变量 `PYTHONUTF8=1`。长片渲染建议将宿主调用超时设为 1800 秒。
 
 卸载 Codex 注册可用 `codex mcp remove BOOX`，不会删除工程、素材或样片。
 
-## 实现与来源
+## 依赖与说明
 
-BOOX 独立编写，参考了 [hey-jian-wei/jianying-mcp](https://github.com/hey-jian-wei/jianying-mcp) 的功能范围，接口经过重新设计。草稿写入基于 [pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft)，使用 [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) 提供 stdio 服务。交换包使用 [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) 验证。具体依赖及版本见 requirements.lock，第三方许可证见各自项目及其安装包。BOOX 为非官方项目。
+BOOX 是面向剪映专业版的非官方项目。草稿写入使用 [pyJianYingDraft](https://github.com/GuanYixuan/pyJianYingDraft)，本机工具通信使用 [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)，音视频处理使用 [FFmpeg](https://ffmpeg.org/)，标准交换包通过 [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO) 读回验证。
+
+[依赖版本清单](requirements.lock)列出了 Python 包版本。资源检索基于 pyJianYingDraft 0.3.1 的本地目录，含两种背景在内共 4,533 条记录，包含会员条目。名称匹配不代表已下载或享有使用权益。各个组件的许可证见对应项目。
