@@ -13,9 +13,9 @@
 
 ## 30 秒看懂 BOOX
 
-https://github.com/user-attachments/assets/5680eac8-1fd7-40e4-a393-629830c572dc
+https://github.com/user-attachments/assets/8f85e877-e8c0-4732-86b7-7f7f466afdf3
 
-这条片子由 BOOX 组接，剪映里保留了 **6 个镜头、10 段字幕、独立配乐和可调的缩放关键帧**。试着停在第 17 秒，左边曲线的变化就是右边图形推近的速度。
+**这条片子就是用 BOOX 剪的。** 拖到第 17 秒，左边的曲线越陡，右边的圆环放大得越快。打开剪映工程，还能逐个调整 6 个镜头、10 段字幕、配乐和缩放关键帧。
 
 [下载视频 · 1080p MP4](https://github.com/huafeng9146-collab/BOOX/raw/refs/heads/main/assets/BOOX-Guide.mp4)　·　[中文字幕](assets/BOOX-Guide.srt)　·　[跟着视频做一遍](VIDEO.md)
 

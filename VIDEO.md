@@ -4,9 +4,9 @@
 
 用 30 秒看完一条口播从粗剪到交付的过程。每一节下方都有一条可以交给 Codex 的指令。先在电脑上安装 BOOX，再把示例中的素材换成自己的本地文件。
 
-https://github.com/user-attachments/assets/5680eac8-1fd7-40e4-a393-629830c572dc
+https://github.com/user-attachments/assets/8f85e877-e8c0-4732-86b7-7f7f466afdf3
 
-[下载 MP4 · 约 7.6 MB](https://github.com/huafeng9146-collab/BOOX/raw/refs/heads/main/assets/BOOX-Guide.mp4)　·　[提取字幕文本](assets/BOOX-Guide.srt)
+[下载 MP4 · 约 7.6 MB](https://github.com/huafeng9146-collab/BOOX/raw/refs/heads/main/assets/BOOX-Guide.mp4)　·　[查看中文字幕 SRT](assets/BOOX-Guide.srt)
 
 播放器加载较慢时，可在解压后的 `assets` 目录直接打开 `BOOX-Guide.mp4`。视频自带中文字幕，单独的 SRT 用于编辑。
 
