@@ -13,7 +13,8 @@
   </g>
   <g fill="#f6fbff" font-family="Arial,Helvetica,sans-serif" font-weight="900">
     <text x="123" y="85" font-size="63" letter-spacing="-3">BOO<tspan fill="#6cf5ca">X</tspan></text>
-    <text x="316" y="62" font-size="15" fill="#99b2cc" font-family="Consolas,monospace" letter-spacing="1.5">WIN x64</text>
+    <path d="M332 46v30" stroke="#385066" stroke-width="2"/>
+    <text x="351" y="68" font-size="15" fill="#99b2cc" font-family="Consolas,monospace" letter-spacing="1.5">WIN x64</text>
   </g>
   <g font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">
     <text x="127" y="118" font-size="21" font-weight="500" fill="#d0deed" letter-spacing="2">剪映本地 MCP</text>
@@ -22,6 +23,6 @@
     <path d="M595 29h14v7l-7 7-7-7z" fill="#d1e2ef"/>
     <rect x="743" y="44" width="218" height="68" rx="14" fill="#68f1c9"/>
     <path d="M780 65v19m-8-8 8 8 8-8m-21 9v6h26v-6" stroke="#09151f" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" fill="none"/>
-    <text x="812" y="87" font-size="24" font-weight="700" fill="#09151f">下载源码 ZIP</text>
+    <text x="806" y="86" font-size="23" font-weight="700" fill="#09151f">下载源码 ZIP</text>
   </g>
 </svg>
